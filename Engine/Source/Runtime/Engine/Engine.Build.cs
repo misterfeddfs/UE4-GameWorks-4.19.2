@@ -93,8 +93,8 @@ public class Engine : ModuleRules
 				"Projects",
                 "MaterialShaderQualitySettings",
                 "CinematicCamera",
-				"Analytics",
-				"AnalyticsET"
+				"Analytics"
+				// "AnalyticsET" // Disabled - causes HTTP.dll crash
             }
 		);
 

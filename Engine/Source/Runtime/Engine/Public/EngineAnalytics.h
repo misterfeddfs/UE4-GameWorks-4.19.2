@@ -6,7 +6,7 @@
 
 class FEngineSessionManager;
 class IAnalyticsProvider;
-class IAnalyticsProviderET;
+// class IAnalyticsProviderET;  // DISABLED - HTTP crash workaround
 
 /**
  * The public interface for the engine's analytics provider singleton.
@@ -44,7 +44,7 @@ private:
 	static bool bIsInitialized;
 	static bool bIsEditorRun;
 	static bool bIsGameRun;
-	static ENGINE_API TSharedPtr<IAnalyticsProviderET> Analytics;
+	static ENGINE_API TSharedPtr<IAnalyticsProvider> Analytics;  // Changed from IAnalyticsProviderET
 	static TSharedPtr<FEngineSessionManager> SessionManager;
 };
 
